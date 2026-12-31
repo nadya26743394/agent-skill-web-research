@@ -1,5 +1,6 @@
 # Agent Skill: Web Research
 
+[![Tests](https://github.com/nadya26743394/agent-skill-web-research/actions/workflows/test.yml/badge.svg)](https://github.com/nadya26743394/agent-skill-web-research/actions/workflows/test.yml)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![AI Agent Skill](https://img.shields.io/badge/AI%20Agent-Skill-7C3AED)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
