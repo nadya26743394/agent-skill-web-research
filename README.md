@@ -1,5 +1,10 @@
 # Agent Skill: Web Research
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![AI Agent Skill](https://img.shields.io/badge/AI%20Agent-Skill-7C3AED)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Last commit](https://img.shields.io/github/last-commit/nadya26743394/agent-skill-web-research)
+
 A reusable skill that teaches an AI agent how to research a question on the web
 and return an answer that is **sourced, dated, and honest about uncertainty** —
 instead of a confident summary of whatever the first search result said.
